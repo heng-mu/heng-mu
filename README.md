@@ -1,16 +1,19 @@
-## Hi there 👋
+## Computational Biology & Genomics
 
-<!--
-**heng-mu/heng-mu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I work on computational methods for understanding genome regulation and biological data.
 
-Here are some ideas to get you started:
+### Research interests
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Functional genomics and epigenomics
+- Gene regulatory modeling
+- Machine learning for biological data
+
+### Selected project
+
+**[FootTrack](https://github.com/ZhangLab-TJ/FootTrack)** — a computational framework for transcription factor footprinting and genome-wide occupancy analysis.
+
+Contribution: computational analysis and workflow development.
+
+### Tools
+
+`Python` · `R` · `Bash` · `Linux` · `HPC / Slurm`
